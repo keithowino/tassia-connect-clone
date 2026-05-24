@@ -1,0 +1,6 @@
+# Backend (Render)
+git add .
+git commit -m "Add admin dashboard, maps, hours, and photo uploads"
+git push
+
+# Frontend (Vercel) - Auto-deploys on push
