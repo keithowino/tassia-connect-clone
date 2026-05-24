@@ -6,8 +6,7 @@ import FreeMap from "./components/common/FreeMap";
 import { formatHours, isOpenNow } from "./utils/formatHours";
 import LoginModal from "./components/auth/LoginModal";
 
-// const API_URL = import.meta.env.VITE_API_URL || "http://localhost:5000/api";
-const API_URL = "http://localhost:5000/api";
+const API_URL = import.meta.env.VITE_API_URL || "http://localhost:5000/api";
 
 function App() {
 	const [businesses, setBusinesses] = useState([]);
